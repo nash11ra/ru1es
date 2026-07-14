@@ -1,10 +1,11 @@
 # NAME: OutsideGames
-# Updated: 2026-01-09
+# Updated: 2026-07-14
 
 # SteamDeck相关
 DOMAIN-SUFFIX,decky.xyz
 DOMAIN-SUFFIX,plugins.deckbrew.xyz
 DOMAIN-SUFFIX,retrohandhelds.gg
+DOMAIN-SUFFIX,steamdeck-images.steamos.cloud
 
 # M1necraft
 ## M1necraft启动器相关
