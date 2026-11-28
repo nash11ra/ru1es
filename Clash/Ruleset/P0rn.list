@@ -1,5 +1,5 @@
 # NAME: P0rn
-# Updated: 2026-05-25
+# Updated: 2026-11-29
 
 # 日本事务所 & 经纪公司
 DOMAIN-SUFFIX,8man.jp
@@ -407,11 +407,6 @@ DOMAIN-SUFFIX,ainan8.com
 DOMAIN-SUFFIX,alhs.link
 DOMAIN-SUFFIX,alhs.live
 DOMAIN-SUFFIX,alhs.xyz
-DOMAIN-SUFFIX,alicesw.click
-DOMAIN-SUFFIX,alicesw.com
-DOMAIN-SUFFIX,alicesw.one
-DOMAIN-SUFFIX,alicesw.org
-DOMAIN-SUFFIX,alicesw.tw
 DOMAIN-SUFFIX,aodu5.com
 DOMAIN-SUFFIX,apoxs.com
 DOMAIN-SUFFIX,avouo.com
@@ -768,6 +763,25 @@ DOMAIN-SUFFIX,diyibanzhu.info
 DOMAIN-SUFFIX,diyibanzhu.me
 DOMAIN-SUFFIX,diyibanzhu.net
 DOMAIN-SUFFIX,diyibanzhu.store
+
+# 爱丽丝书屋
+DOMAIN-SUFFIX,alicesw.click
+DOMAIN-SUFFIX,alicesw.com
+DOMAIN-SUFFIX,alicesw.one
+DOMAIN-SUFFIX,alicesw.org
+DOMAIN-SUFFIX,alicesw.tw
+DOMAIN-SUFFIX,alicesw1.homes
+DOMAIN-SUFFIX,alicesw1.quest
+DOMAIN-SUFFIX,alicesw2.homes
+DOMAIN-SUFFIX,alicesw3.homes
+DOMAIN-SUFFIX,alicesw4.homes
+DOMAIN-SUFFIX,alicesw5.homes
+DOMAIN-SUFFIX,alicesw6.homes
+DOMAIN-SUFFIX,alicesw7.homes
+DOMAIN-SUFFIX,alicesw8.homes
+DOMAIN-SUFFIX,alicesw9.homes
+DOMAIN-SUFFIX,als1007.space
+DOMAIN-SUFFIX,asw4.cc
 
 
 # 欧美事务所 & Hardc0re & BDSM & Trans
